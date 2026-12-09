@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fashion Design Skill — assistant IA spécialisé en création de mode, développement produit et tech packs.">
+  <title>Fashion Design Skill</title>
+  <style>
+    :root { --ink:#171313; --paper:#f7f3ee; --accent:#b33a50; --line:#ddd2c7; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Georgia, "Times New Roman", serif; color:var(--ink); background:var(--paper); }
+    header { min-height:78vh; display:grid; place-items:center; text-align:center; padding:48px 24px; border-bottom:1px solid var(--line); }
+    .eyebrow { text-transform:uppercase; letter-spacing:.18em; font:600 12px Arial,sans-serif; color:var(--accent); }
+    h1 { max-width:900px; margin:18px auto 20px; font-size:clamp(52px,9vw,112px); line-height:.88; letter-spacing:-.055em; }
+    .intro { max-width:660px; margin:auto; font-size:clamp(18px,2vw,24px); line-height:1.55; }
+    .actions { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:32px; }
+    a.button { padding:14px 20px; border:1px solid var(--ink); color:var(--ink); text-decoration:none; font:700 13px Arial,sans-serif; text-transform:uppercase; letter-spacing:.08em; }
+    a.button.primary { background:var(--ink); color:white; }
+    main { max-width:1100px; margin:auto; padding:72px 24px; }
+    h2 { font-size:clamp(36px,5vw,64px); letter-spacing:-.04em; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    article { border-top:1px solid var(--ink); padding-top:18px; }
+    article h3 { font-size:25px; margin:0 0 10px; }
+    article p { line-height:1.6; }
+    .structure { margin-top:68px; display:grid; grid-template-columns:1fr 1fr; gap:48px; }
+    code { background:#ebe4da; padding:3px 6px; }
+    pre { overflow:auto; border:1px solid var(--line); background:white; padding:22px; line-height:1.8; }
+    footer { border-top:1px solid var(--line); text-align:center; padding:28px 24px; font:13px Arial,sans-serif; }
+    @media(max-width:760px) { .grid,.structure { grid-template-columns:1fr; } header { min-height:68vh; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="eyebrow">Assistant IA spécialisé</div>
+      <h1>Fashion Design Skill</h1>
+      <p class="intro">Une compétence réutilisable pour transformer une IA en partenaire de création de mode, du concept au développement technique.</p>
+      <div class="actions">
+        <a class="button primary" href="SKILL.md">Voir la compétence</a>
+        <a class="button" href="README.md">Documentation</a>
+        <a class="button" href="https://github.com/leunang10/FASHION-DESIGN">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h2>Du premier croquis à la production</h2>
+    <div class="grid">
+      <article>
+        <h3>01 — Concevoir</h3>
+        <p>Silhouettes, proportions, palette couleur, matières, finitions et cohérence du concept.</p>
+      </article>
+      <article>
+        <h3>02 — Construire</h3>
+        <p>Plans techniques, nomenclatures, mesures, couture et points de contrôle qualité.</p>
+      </article>
+      <article>
+        <h3>03 — Créer une collection</h3>
+        <p>Thème, ADN visuel, gamme de pièces, look list et stratégie de coordination.</p>
+      </article>
+    </div>
+
+    <div class="structure">
+      <div>
+        <h2>Ce que contient le projet</h2>
+        <p><code>SKILL.md</code> définit le rôle et les instructions principales. Les dossiers <code>references</code> et <code>templates</code> fournissent les guides pratiques et les formats réutilisables.</p>
+      </div>
+      <pre>fashion-design/
+├── SKILL.md
+├── README.md
+├── references/
+└── templates/</pre>
+    </div>
+
+    <div class="actions">
+      <a class="button primary" href="SKILL.md">Utiliser les instructions</a>
+      <a class="button" href="templates/collection-planner.md">Ouvrir le planner</a>
+    </div>
+  </main>
+
+  <footer>Fashion Design Skill · leunang10/FASHION-DESIGN</footer>
+</body>
+</html>
